@@ -1,0 +1,1 @@
+global.kris_used_select = false;
